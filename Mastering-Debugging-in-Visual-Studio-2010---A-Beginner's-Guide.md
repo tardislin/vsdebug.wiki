@@ -26,6 +26,7 @@ Attach process will start a debug session for the application. Very much familia
   * Set Next Statement go to the particular line, Right click on the line and select "Set Next Statement" / Ctrl + Shift + F10  change the path of execution 
   * Show Next Statement [Ctrl+*]  marked as yellow    
 * Labeling in Break Point    
+
 * Conditional Breakpoint    
 * Import / Export Breakpoint    
 * Breakpoint Hit Count    
