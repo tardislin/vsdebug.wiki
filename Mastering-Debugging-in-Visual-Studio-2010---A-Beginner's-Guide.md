@@ -1,15 +1,27 @@
-## Table of Contents   
+
 http://www.cnblogs.com/zhangchenliang/archive/2013/05/02/3054445.html   
 
-Introduction   
+### Introduction   
+debugging is a process of finding out defects in the program and fixing them.
+When you have some defects in your code, first of all you need to identify the root cause of the defect, which is called the debugging
 
-How to Start?   
+All the important features of VS IDE for debugging like Breakpoint, labeling and saving breakpoints, putting conditions and filter on breakpoints, DataTips, Watch windows, Multithreaded debugging, Thread window, overview of parallel debugging and overview of IntelliTrace Debugging. I hope this will be very helpful for beginners to start up with and for becoming an expert on debugging. Please note, targeted Visual Studio version is Visual Studio 2010. Many things are common in older versions, but many features such as Labeling breakpoint, Pinned DataTip, Multithreaded Debugging, Parallel debugging and IntelliTrace are added in VS 2010.
 
-Breakpoints    
-* Debugging with Breakpoints    
-  * Step Over    
-  * Step Into   
-  * Step Out    
+### How to Start?   
+Start Debugging: Debug Menu--select "Start Debugging" or press [F5]
+If you have placed breakpoints in your code, then execution will begin automatically.
+http://www.codeproject.com/KB/cs/MasteringInDebugging/debug1.png   
+
+Another way to start the debugging by "Attach Process". 
+Attach process will start a debug session for the application. Very much familiar with the attach process debugging for ASP.NET Web Application.  
+[Debug Your ASP.NET Application that Hosted on IIS](http://www.cnblogs.com/zhangchenliang/archive/2013/05/02/3054445.html)   
+[Remote IIS Debugging: Debug your ASP.NET Application which is hosted on "Remote IIS Server"](http://www.codeproject.com/Articles/38132/Remote-IIS-Debugging-Debug-your-ASP-NET-Applicatio)
+
+### Breakpoints    
+* Debugging with Breakpoints   clicking on the side bar of code or pressing [F9]  
+  * Step Over/[F10] execute the code line by line    
+  * Step Into/[F11] debugger will go inside the method   
+  * Step Out/[Shift-F11]    
   * Continue    
   * Set Next Statement   
   * Show Next Statement    
