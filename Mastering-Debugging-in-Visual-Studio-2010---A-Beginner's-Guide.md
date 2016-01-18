@@ -19,12 +19,12 @@ Attach process will start a debug session for the application. Very much familia
 
 ### Breakpoints    
 * Debugging with Breakpoints   clicking on the side bar of code or pressing [F9]  
-  * Step Over/[F10] execute the code line by line    
-  * Step Into/[F11] debugger will go inside the method   
-  * Step Out/[Shift-F11]    
-  * Continue    
-  * Set Next Statement   
-  * Show Next Statement    
+  * Step Over/ [F10] 单步执行 execute the code line by line    
+  * Step Into/ [F11] 单步进入 debugger will go inside the method   
+  * Step Out/ [Shift-F11] 单步跳出 the execution will complete the execution of the method and will pause at the next statement from where it called    
+  * Continue/ [F5] continue the program flow unless it reaches the next breakpoint     
+  * Set Next Statement go to the particular line, Right click on the line and select "Set Next Statement" / Ctrl + Shift + F10  change the path of execution 
+  * Show Next Statement [Ctrl+*]  marked as yellow    
 * Labeling in Break Point    
 * Conditional Breakpoint    
 * Import / Export Breakpoint    
